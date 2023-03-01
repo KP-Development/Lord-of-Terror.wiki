@@ -1,4 +1,4 @@
-# Planned Major Features List
+# Planned Major Features
 
 ## Improved Inventory Highlighting
 Replaces item outlines with a new highlighting system. Mouseover on items will show brighter colors for the item graphic and back slot. Holding an item and mouseover will show the applicable paste/swap slot in another color (orange).
@@ -44,6 +44,8 @@ Diablo will become a unique monster, and will not end the game after he's defeat
 
 ## Named dungeon levels
 All dungeon levels will have a proper name, rather than a number
+
+# Planned Minor Features
 
 ## Replace Stormshield Graphic
 ## Revise UITYPE for items (Which base items Uniques will go on)
