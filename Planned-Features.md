@@ -43,11 +43,15 @@ Mana and life loss from bad shrines and black deaths will only be limited to the
 Diablo will become a unique monster, and will not end the game after he's defeated. He will drop a soulstone that can be used to end the game and give you a difficulty completion level.
 
 ## Named dungeon levels
-All dungeon levels will have a proper name, rather than a number
+All dungeon levels will have a proper name, rather than a number.
 
 # Planned Minor Features
 
 ## Replace Stormshield Graphic
-## Revise UITYPE for items (Which base items Uniques will go on)
-## Revise bow melee logic (Elemental bows will do elemental damage to barrels, which means monsters inside them will get hit with elemental damage)
-## Fix item alignment for equipped items smaller than their slots
+Replace the Stormshield graphic (default Gothic Shield) with the unused Stormshield graphic.
+## Revise UITYPE For Base Items
+Changes which base items can be used to become specific Unique Items.
+## Revise Bow Melee Logic
+Elemental bows will do elemental damage to barrels, which means monsters inside them will get hit with elemental damage
+## Fix Equipment Alignment
+Fixes an issue with items smaller than the equipment slot not being centered properly.
